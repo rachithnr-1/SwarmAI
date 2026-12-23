@@ -2,7 +2,7 @@
 
 **Ask questions about a PDF and watch an ant colony find the answer.**
 
-Swarm Reader cuts a PDF into chunks, links them into a graph, and releases a colony of simulated ants (Ant Colony Optimisation, ACO) that walk the graph looking for the chunks most relevant to your question. Every decision the ants make is recorded, so you can pause the run, click an ant or a pheromone trail, and see the exact maths behind its choices. The result is a retrieval method you can *watch*, *inspect* and *benchmark*, not a black box.
+SwarmReader divides a PDF into smaller chunks and connects them through a graph structure. It then uses Ant Colony Optimisation (ACO) to simulate ants exploring the graph and identifying the chunks most relevant to a given question. Each ant's movement and decision is recorded, allowing users to pause the process, inspect individual ants and pheromone trails, and understand the calculations behind their choices. This makes the retrieval process transparent, interactive, and measurable rather than a black-box operation.
 
 > **What this is not.** ACO is not claimed to beat vector search. The built-in benchmark exists so you can measure whether it helps on your documents, and at what cost.
 
